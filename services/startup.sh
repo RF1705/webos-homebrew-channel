@@ -140,7 +140,7 @@ else
     # Optional Bluetooth HID output-report workaround for verified LG builds.
     if [[ -e /var/luna/preferences/webosbrew_bluetooth_hid_fix ]]; then
         /bin/sh "${SERVICE_DIR}/bluetooth-hid-fix.sh" --apply 200>&- ||
-            echo "[!] Bluetooth HID fix skipped or failed; see /tmp/webosbrew-bluetooth-hid-fix.log" >&2
+            echo "[!] Bluetooth HID fix skipped or failed; see /var/lib/webosbrew/bluetooth-hid-fix.log" >&2
     fi
 
     # Run user startup hooks

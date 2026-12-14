@@ -78,7 +78,10 @@ apply_fix() (
 case "$#" in
     1)
         [ "$1" = --apply ] || fail 'Expected --apply.'
-        apply_fix > /tmp/webosbrew-bluetooth-hid-fix.log 2>&1
+        [ "$(id -u)" = 0 ] || fail 'Root required.'
+        umask 077
+        mkdir -p /var/lib/webosbrew
+        apply_fix > /var/lib/webosbrew/bluetooth-hid-fix.log 2>&1
         ;;
     3)
         [ "$1" = --build ] || fail 'Expected --build SOURCE DESTINATION.'

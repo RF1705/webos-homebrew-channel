@@ -19,7 +19,7 @@ Other controllers and firmware builds are not yet verified.
 - If restarting the Bluetooth service fails, the script attempts to restore the
   original mount and restart the service. Disable the toggle and reboot to undo.
 - Boot integration and other Bluetooth devices still require hardware testing.
-- Diagnostics: `/tmp/webosbrew-bluetooth-hid-fix.log`.
+- Diagnostics: `/var/lib/webosbrew/bluetooth-hid-fix.log`.
 
 To test copy generation without mounting or restarting anything:
 
