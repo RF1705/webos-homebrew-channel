@@ -50,6 +50,7 @@ const availableFlags = {
   failsafe: 'webosbrew_failsafe',
   sshdEnabled: 'webosbrew_sshd_enabled',
   blockUpdates: 'webosbrew_block_updates',
+  bluetoothHidFix: 'webosbrew_bluetooth_hid_fix',
 } as const;
 type FlagName = keyof typeof availableFlags;
 type FlagFileName = (typeof availableFlags)[FlagName];
