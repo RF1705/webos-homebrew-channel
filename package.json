@@ -32,6 +32,7 @@
         "services/package.json",
         "services/run-js-service",
         "services/startup.sh",
+        "services/bluetooth-hid-fix.sh",
         "services/jumpstart.sh",
         "services/elevate-service"
     ],
